@@ -142,5 +142,3 @@ stateDiagram-v2
 | A missing echo reads as 0 cm, which counts as a car | Ignore zero readings |
 | Gate movement blocks the loop, so one car is served at a time | Move to a non-blocking state machine |
 | The space count resets on power-off | Store it in EEPROM |
-
----
