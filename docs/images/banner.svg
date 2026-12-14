@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Smart Car Parking System, Arduino Uno">
+  <rect width="1200" height="320" rx="20" fill="#0f1b2d"/>
+  <!-- road -->
+  <rect y="252" width="1200" height="40" fill="#1c2b44"/>
+  <path d="M30 272H1170" stroke="#f5c542" stroke-width="4" stroke-dasharray="34 24"/>
+  <!-- title -->
+  <g font-family="Helvetica, Arial, sans-serif">
+    <text x="64" y="104" font-size="54" font-weight="700" fill="#ffffff">Smart Car Parking</text>
+    <text x="64" y="148" font-size="24" fill="#8fb8e8">Automatic gates and live space counting</text>
+    <text x="64" y="196" font-size="18" fill="#5ed0c4" letter-spacing="2">ARDUINO UNO  ·  C++  ·  DIRECT PORT I/O</text>
+  </g>
+  <!-- LCD -->
+  <g transform="translate(34 0)">
+  <rect x="740" y="46" width="396" height="150" rx="10" fill="#0a7d46"/>
+  <rect x="762" y="68" width="352" height="106" rx="6" fill="#111"/>
+  <rect x="774" y="80" width="328" height="82" rx="4" fill="#a6e22e"/>
+  <g font-family="Courier New, Courier, monospace" font-size="32" font-weight="700" fill="#14260a">
+    <text x="790" y="118">Spaces: 3</text>
+    <text x="790" y="150" opacity="0.18">················</text>
+  </g>
+  </g>
+  <!-- gate -->
+  <rect x="642" y="178" width="20" height="74" rx="4" fill="#8fa3bf"/>
+  <g transform="rotate(-38 652 190)">
+    <rect x="652" y="184" width="118" height="12" rx="6" fill="#ffffff"/>
+    <path d="M674 184h20v12h-20zM714 184h20v12h-20zM752 184h12v12h-12z" fill="#e5484d"/>
+  </g>
+  <circle cx="652" cy="190" r="10" fill="#f5c542"/>
+  <!-- car -->
+  <g transform="translate(470 208)">
+    <path d="M8 40Q8 26 24 24L40 6Q44 2 52 2H96Q104 2 110 8L126 24Q144 26 144 40V48H8Z" fill="#3b82f6"/>
+    <path d="M46 10H70V24H34ZM78 10H96L112 24H78Z" fill="#cfe4ff"/>
+    <circle cx="40" cy="48" r="14" fill="#0b1220" stroke="#8fa3bf" stroke-width="5"/>
+    <circle cx="114" cy="48" r="14" fill="#0b1220" stroke="#8fa3bf" stroke-width="5"/>
+  </g>
+</svg>
