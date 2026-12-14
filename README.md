@@ -144,9 +144,3 @@ stateDiagram-v2
 | The space count resets on power-off | Store it in EEPROM |
 
 ---
-
-<div align="center">
-
-Made with ❤️ by **Juliano Sinaj**
-
-</div>
